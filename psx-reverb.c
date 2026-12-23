@@ -546,6 +546,12 @@ void preset_load(PsxReverb *psx_rev, int preset_index) {
 }
 
 static const uint16_t presets[NUM_PRESETS][0x20] = {
+    /*
+     *  dAPF1,  dAPF2,  vIIR,   vCOMB1, vCOMB2, vCOMB3, vCOMB4, vWALL,
+     *  vAPF1,  vAPF2,  mLSAME, mRSAME, mLCOMB1,mRCOMB1,mLCOMB2,mRCOMB2,
+     *  dLSAME, dRSAME, mLDIFF, mRDIFF, mLCOMB3,mRCOMB3,mLCOMB4,mRCOMB4,
+     *  dLDIFF, dRDIFF, mLAPF1, mRAPF1, mLAPF2, mRAPF2, vLIN,   vRIN,
+     */
     {
         /* Name: Room, SPU mem required: 0x26C0 */
         0x007D, 0x005B, 0x6D80, 0x54B8, 0xBED0, 0x0000, 0x0000, 0xBA80,
